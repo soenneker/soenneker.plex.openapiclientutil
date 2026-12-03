@@ -44,7 +44,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Plex.HttpClients" Version="11.0.201" />
+        <PackageReference Include="Soenneker.Plex.HttpClients" Version="11.0.204" />
         <PackageReference Include="Soenneker.Plex.OpenApiClient" Version="11.0.73" />
     </ItemGroup>
 </Project>
