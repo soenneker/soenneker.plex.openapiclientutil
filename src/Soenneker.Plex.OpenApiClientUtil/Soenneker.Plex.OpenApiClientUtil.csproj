@@ -44,8 +44,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.932" />
-        <PackageReference Include="Soenneker.Plex.HttpClients" Version="11.0.239" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.933" />
+        <PackageReference Include="Soenneker.Plex.HttpClients" Version="11.0.241" />
         <PackageReference Include="Soenneker.Plex.OpenApiClient" Version="11.0.76" />
     </ItemGroup>
 </Project>
